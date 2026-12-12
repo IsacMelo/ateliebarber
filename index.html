@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <title>Ateliê Barber — Mais que um corte. Uma assinatura.</title>
+  <meta name="description" content="Ateliê Barber: barbearia contemporânea premium. Corte, barba e acabamento com precisão e personalidade. Projeto conceitual com dados fictícios, desenvolvido pela Melo Visual.">
+  <meta name="theme-color" content="#171717">
+  <meta name="color-scheme" content="dark">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Ateliê Barber — Mais que um corte. Uma assinatura.">
+  <meta property="og:description" content="Barbearia contemporânea premium. Projeto conceitual com dados fictícios, por Melo Visual.">
+
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+
+  <!-- Fontes: Cormorant Garamond (títulos) + Manrope (textos e navegação) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Marca o html como "js" antes da pintura: as animações de entrada só se escondem se o JS existir -->
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+  <!-- =====================================================
+       HEADER + MENU
+       No celular, o <nav> vira um painel em tela cheia com os
+       links na metade de baixo (alcance do polegar).
+       Em telas ≥ 1024px ele vira o menu horizontal.
+       ===================================================== -->
+  <header class="site-header">
+    <div class="site-header__bar container">
+      <a class="logo" href="#inicio" aria-label="Ateliê Barber — início">
+        <span class="logo__main">ATELIÊ</span>
+        <span class="logo__sub">BARBER</span>
+      </a>
+
+      <nav class="nav" id="menu" aria-label="Principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#servicos"><span aria-hidden="true">01</span>Serviços</a></li>
+          <li><a class="nav__link" href="#galeria"><span aria-hidden="true">02</span>Galeria</a></li>
+          <li><a class="nav__link" href="#profissionais"><span aria-hidden="true">03</span>Profissionais</a></li>
+          <li><a class="nav__link" href="#localizacao"><span aria-hidden="true">04</span>Localização</a></li>
+          <li><a class="nav__link" href="#avaliacoes"><span aria-hidden="true">05</span>Avaliações</a></li>
+        </ul>
+        <div class="nav__foot">
+          <a class="btn btn--primary" href="#agendamento">Agendar horário</a>
+          <p class="nav__note">Seg–Sex 09h–20h · Sáb 09h–18h<br>Dados demonstrativos · projeto conceitual</p>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn--primary btn--sm" href="#agendamento">Agendar</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">
+          <span class="sr-only">Abrir menu</span>
+          <span class="menu-toggle__bars" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- =====================================================
+         HERO
+         ===================================================== -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero__media">
+        <img
+          src="img/hero-cadeira-800.webp"
+          srcset="img/hero-cadeira-800.webp 800w, img/hero-cadeira-1400.webp 1400w"
+          sizes="(min-width: 1024px) 58vw, 100vw"
+          width="800" height="1000"
+          fetchpriority="high"
+          alt="Cadeira de barbeiro em couro preto e metal cromado, em um salão com luz baixa e piso de madeira">
+      </div>
+
+      <div class="hero__content">
+        <p class="eyebrow">Barbearia contemporânea</p>
+        <h1 class="display hero__title" id="hero-title">Seu estilo começa nos <em>detalhes.</em></h1>
+        <p class="hero__lead">Precisão, personalidade e cuidado em cada corte.</p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#agendamento">Agendar horário</a>
+          <a class="link-arrow" href="#servicos">Conhecer serviços</a>
+        </div>
+
+        <div class="hero__foot">
+          <span>Mais que um corte. Uma assinatura.</span>
+          <span>Projeto conceitual · dados fictícios</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         ASSINATURA (conceito da marca)
+         ===================================================== -->
+    <section class="section section--charcoal" id="assinatura" aria-labelledby="assinatura-title">
+      <div class="container signature">
+        <div class="signature__text" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__n">00</span> O ateliê</p>
+          <h2 class="display" id="assinatura-title">Mais que um corte. <em>Uma assinatura.</em></h2>
+          <p class="lead">Cada corte é desenhado para o seu rosto, a sua rotina e o seu jeito. Sem fórmula pronta, sem pressa.</p>
+        </div>
+
+        <figure class="signature__photo" data-reveal>
+          <img
+            src="img/assinatura-ferramentas-900.webp"
+            srcset="img/assinatura-ferramentas-900.webp 900w, img/assinatura-ferramentas-1600.webp 1600w"
+            sizes="(min-width: 1024px) 50vw, 100vw"
+            width="900" height="600" loading="lazy" decoding="async"
+            alt="Máquinas de corte, tesouras, pente e pomadas organizados sobre uma pedra escura e uma mesa de madeira">
+        </figure>
+
+        <ol class="values" data-reveal>
+          <li class="values__item">
+            <span class="values__n" aria-hidden="true">01</span>
+            <h3 class="values__title">Precisão</h3>
+            <p>Medidas, linhas e transições resolvidas no detalhe.</p>
+          </li>
+          <li class="values__item">
+            <span class="values__n" aria-hidden="true">02</span>
+            <h3 class="values__title">Identidade</h3>
+            <p>Um visual que conversa com quem você é.</p>
+          </li>
+          <li class="values__item">
+            <span class="values__n" aria-hidden="true">03</span>
+            <h3 class="values__title">Cuidado</h3>
+            <p>Atendimento calmo, do primeiro corte ao acabamento.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SERVIÇOS E PREÇOS
+         Cada linha é um link: leva ao agendamento já com o serviço escolhido (data-service).
+         ===================================================== -->
+    <section class="section" id="servicos" aria-labelledby="servicos-title">
+      <div class="container services">
+        <figure class="services__photo" data-reveal>
+          <img
+            src="img/servicos-maquinas-800.webp"
+            srcset="img/servicos-maquinas-800.webp 800w, img/servicos-maquinas-1400.webp 1400w"
+            sizes="(min-width: 1024px) 40vw, 100vw"
+            width="800" height="1198" loading="lazy" decoding="async"
+            alt="Máquinas de corte e pentes-guia alinhados sobre uma mesa de madeira">
+        </figure>
+
+        <div class="services__body">
+          <header class="section-head" data-reveal>
+            <p class="eyebrow"><span class="eyebrow__n">01</span> Serviços e preços</p>
+            <h2 class="display" id="servicos-title">Escolha o seu <em>ritual.</em></h2>
+          </header>
+
+          <a class="combo" href="#agendamento" data-service="Corte + barba" data-reveal>
+            <span class="combo__tag">Destaque da casa</span>
+            <span class="combo__name">Corte + barba</span>
+            <span class="combo__desc">O visual completo em um só horário.</span>
+            <span class="combo__price">
+              <span class="combo__now"><small>R$</small> 65</span>
+              <span class="combo__was"><span class="sr-only">de </span>R$ 75</span>
+              <span class="combo__save">economia de R$ 10</span>
+            </span>
+            <span class="link-arrow combo__cta">Agendar este combo</span>
+          </a>
+
+          <ul class="price-list" data-reveal>
+            <li>
+              <a class="price-row" href="#agendamento" data-service="Corte masculino">
+                <span class="price-row__name">Corte masculino</span>
+                <span class="price-row__desc">Máquina e tesoura, finalizado ao seu estilo.</span>
+                <span class="price-row__price"><small>R$</small> 45</span>
+              </a>
+            </li>
+            <li>
+              <a class="price-row" href="#agendamento" data-service="Barba">
+                <span class="price-row__name">Barba</span>
+                <span class="price-row__desc">Desenho, alinhamento e acabamento.</span>
+                <span class="price-row__price"><small>R$</small> 30</span>
+              </a>
+            </li>
+            <li>
+              <a class="price-row" href="#agendamento" data-service="Pigmentação">
+                <span class="price-row__name">Pigmentação</span>
+                <span class="price-row__desc">Realce de contornos e falhas.</span>
+                <span class="price-row__price"><small>R$</small> 25</span>
+              </a>
+            </li>
+            <li>
+              <a class="price-row" href="#agendamento" data-service="Sobrancelha">
+                <span class="price-row__name">Sobrancelha</span>
+                <span class="price-row__desc">Limpeza e alinhamento.</span>
+                <span class="price-row__price"><small>R$</small> 15</span>
+              </a>
+            </li>
+            <li>
+              <a class="price-row" href="#agendamento" data-service="Corte infantil">
+                <span class="price-row__name">Corte infantil</span>
+                <span class="price-row__desc">Para os pequenos, com paciência.</span>
+                <span class="price-row__price"><small>R$</small> 35</span>
+              </a>
+            </li>
+          </ul>
+
+          <p class="fineprint">Valores demonstrativos. Toque em um serviço para agendar.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         GALERIA (filtros funcionais — js/main.js › initGallery)
+         ===================================================== -->
+    <section class="section section--charcoal" id="galeria" aria-labelledby="galeria-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__n">02</span> Galeria</p>
+          <h2 class="display" id="galeria-title">Cortes que <em>assinam.</em></h2>
+        </header>
+
+        <div class="filters" role="group" aria-label="Filtrar galeria por categoria">
+          <button class="filter" type="button" data-filter="todos" aria-pressed="true">Todos</button>
+          <button class="filter" type="button" data-filter="degrade" aria-pressed="false">Degradê</button>
+          <button class="filter" type="button" data-filter="social" aria-pressed="false">Social</button>
+          <button class="filter" type="button" data-filter="texturizado" aria-pressed="false">Texturizado</button>
+          <button class="filter" type="button" data-filter="barba" aria-pressed="false">Barba</button>
+        </div>
+        <p class="sr-only" id="gallery-status" role="status" aria-live="polite"></p>
+
+        <div class="gallery" id="gallery">
+          <figure class="gallery__item" data-cat="degrade social barba">
+            <img src="img/corte-degrade-800.webp" srcset="img/corte-degrade-800.webp 800w, img/corte-degrade-1400.webp 1400w"
+                 sizes="(min-width: 1024px) 30vw, (min-width: 768px) 32vw, 48vw" width="800" height="1000" loading="lazy" decoding="async"
+                 style="--oy: 45%"
+                 alt="Barbeiro finalizando um degradê com tesoura de desbaste e pente; cliente com barba cheia">
+            <figcaption>Degradê com acabamento</figcaption>
+          </figure>
+
+          <figure class="gallery__item" data-cat="texturizado degrade">
+            <img src="img/corte-textura-800.webp" srcset="img/corte-textura-800.webp 800w, img/corte-textura-1400.webp 1400w"
+                 sizes="(min-width: 1024px) 30vw, (min-width: 768px) 32vw, 48vw" width="800" height="1200" loading="lazy" decoding="async"
+                 style="--ox: 40%; --oy: 30%"
+                 alt="Barbeiro secando e modelando o cabelo texturizado de um cliente sorrindo">
+            <figcaption>Textura e finalização</figcaption>
+          </figure>
+
+          <figure class="gallery__item" data-cat="texturizado">
+            <img src="img/barba-detalhe-800.webp" srcset="img/barba-detalhe-800.webp 800w, img/barba-detalhe-1400.webp 1400w"
+                 sizes="(min-width: 1024px) 30vw, (min-width: 768px) 32vw, 48vw" width="800" height="1200" loading="lazy" decoding="async"
+                 style="--ox: 55%; --oy: 35%"
+                 alt="Detalhe de tesoura de desbaste e pente trabalhando o volume do cabelo escuro">
+            <figcaption>Volume e textura</figcaption>
+          </figure>
+
+          <figure class="gallery__item" data-cat="barba">
+            <img src="img/barba-detalhe-800.webp" srcset="img/barba-detalhe-800.webp 800w, img/barba-detalhe-1400.webp 1400w"
+                 sizes="(min-width: 1024px) 40vw, (min-width: 768px) 45vw, 70vw" width="800" height="1200" loading="lazy" decoding="async"
+                 style="--zoom: 1.7; --ox: 30%; --oy: 82%"
+                 alt="Close da barba e da lateral do cabelo de um cliente durante o acabamento">
+            <figcaption>Barba definida</figcaption>
+          </figure>
+
+          <figure class="gallery__item" data-cat="barba degrade">
+            <img src="img/corte-degrade-1400.webp" srcset="img/corte-degrade-800.webp 800w, img/corte-degrade-1400.webp 1400w"
+                 sizes="(min-width: 1024px) 40vw, (min-width: 768px) 45vw, 70vw" width="800" height="1000" loading="lazy" decoding="async"
+                 style="--zoom: 1.75; --ox: 62%; --oy: 64%"
+                 alt="Close do degradê na lateral e da barba bem aparada">
+            <figcaption>Barba e degradê</figcaption>
+          </figure>
+
+          <figure class="gallery__item" data-cat="barba">
+            <img src="img/corte-textura-1400.webp" srcset="img/corte-textura-800.webp 800w, img/corte-textura-1400.webp 1400w"
+                 sizes="(min-width: 1024px) 40vw, (min-width: 768px) 45vw, 70vw" width="800" height="1200" loading="lazy" decoding="async"
+                 style="--zoom: 1.9; --ox: 25%; --oy: 52%"
+                 alt="Close de uma barba ruiva bem alinhada e do cabelo com degradê">
+            <figcaption>Barba cheia</figcaption>
+          </figure>
+        </div>
+
+        <p class="fineprint">Fotografias demonstrativas.</p>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         PROFISSIONAIS (fictícios)
+         ===================================================== -->
+    <section class="section" id="profissionais" aria-labelledby="pros-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__n">03</span> Profissionais</p>
+          <h2 class="display" id="pros-title">Mãos que <em>conhecem o ofício.</em></h2>
+          <p class="swipe-hint" aria-hidden="true">Deslize para ver todos →</p>
+        </header>
+
+        <div class="team" role="region" aria-label="Profissionais — role para o lado para ver todos" tabindex="0">
+          <article class="pro">
+            <div class="pro__photo">
+              <img src="img/corte-degrade-800.webp" srcset="img/corte-degrade-800.webp 800w, img/corte-degrade-1400.webp 1400w"
+                   sizes="(min-width: 1024px) 30vw, (min-width: 768px) 32vw, 75vw" width="800" height="1000" loading="lazy" decoding="async"
+                   style="--ox: 60%; --oy: 50%"
+                   alt="Foto demonstrativa: barbeiro trabalhando um degradê com tesoura e pente">
+            </div>
+            <h3 class="pro__name">Rafael</h3>
+            <p class="pro__role">Especialista em degradê</p>
+            <p class="pro__note">Profissional fictício · foto demonstrativa</p>
+            <a class="link-arrow" href="#agendamento" data-pro="Rafael">Agendar com Rafael</a>
+          </article>
+
+          <article class="pro">
+            <div class="pro__photo">
+              <img src="img/corte-textura-800.webp" srcset="img/corte-textura-800.webp 800w, img/corte-textura-1400.webp 1400w"
+                   sizes="(min-width: 1024px) 30vw, (min-width: 768px) 32vw, 75vw" width="800" height="1200" loading="lazy" decoding="async"
+                   style="--ox: 50%; --oy: 38%"
+                   alt="Foto demonstrativa: barbeiro de avental jeans e máscara preta modelando o cabelo de um cliente">
+            </div>
+            <h3 class="pro__name">Lucas</h3>
+            <p class="pro__role">Especialista em cortes clássicos</p>
+            <p class="pro__note">Profissional fictício · foto demonstrativa</p>
+            <a class="link-arrow" href="#agendamento" data-pro="Lucas">Agendar com Lucas</a>
+          </article>
+
+          <article class="pro">
+            <div class="pro__photo">
+              <img src="img/barba-detalhe-800.webp" srcset="img/barba-detalhe-800.webp 800w, img/barba-detalhe-1400.webp 1400w"
+                   sizes="(min-width: 1024px) 30vw, (min-width: 768px) 32vw, 75vw" width="800" height="1200" loading="lazy" decoding="async"
+                   style="--ox: 40%; --oy: 62%"
+                   alt="Foto demonstrativa: mãos de barbeiro acertando a lateral do cabelo e a barba de um cliente">
+            </div>
+            <h3 class="pro__name">André</h3>
+            <p class="pro__role">Especialista em barba e acabamento</p>
+            <p class="pro__note">Profissional fictício · foto demonstrativa</p>
+            <a class="link-arrow" href="#agendamento" data-pro="André">Agendar com André</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         AGENDAMENTO (js/main.js › initBooking)
+         Monta a mensagem e abre o WhatsApp. Nada é reservado de verdade.
+         ===================================================== -->
+    <section class="section booking" id="agendamento" aria-labelledby="agendamento-title">
+      <div class="booking__bg" aria-hidden="true">
+        <img src="img/ambiente-dourado-900.webp" srcset="img/ambiente-dourado-900.webp 900w, img/ambiente-dourado-1400.webp 1400w"
+             sizes="100vw" width="900" height="1345" loading="lazy" decoding="async" alt="">
+      </div>
+
+      <div class="container booking__grid">
+        <header class="booking__intro" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__n">04</span> Agendamento</p>
+          <h2 class="display" id="agendamento-title">Reserve o seu <em>horário.</em></h2>
+          <p class="lead">Escolha serviço, profissional e horário. Enviamos tudo pronto para o WhatsApp.</p>
+          <p class="fineprint fineprint--ivory">Demonstração: número fictício <strong data-whatsapp-display>(00) 00000-0000</strong>. Nenhuma reserva é criada ou confirmada.</p>
+        </header>
+
+        <form class="form" id="booking-form" data-reveal>
+          <div class="field">
+            <label class="field__label" for="f-name">Seu nome <span class="field__opt">(opcional)</span></label>
+            <input class="field__control" id="f-name" name="name" type="text" autocomplete="given-name" maxlength="60" placeholder="Como devemos te chamar?">
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="f-service">Serviço</label>
+            <select class="field__control" id="f-service" name="service" required>
+              <option value="">Selecione o serviço</option>
+              <option value="Corte masculino" data-price="45">Corte masculino — R$ 45</option>
+              <option value="Barba" data-price="30">Barba — R$ 30</option>
+              <option value="Corte + barba" data-price="65">Corte + barba — R$ 65</option>
+              <option value="Pigmentação" data-price="25">Pigmentação — R$ 25</option>
+              <option value="Sobrancelha" data-price="15">Sobrancelha — R$ 15</option>
+              <option value="Corte infantil" data-price="35">Corte infantil — R$ 35</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="f-pro">Profissional</label>
+            <select class="field__control" id="f-pro" name="pro">
+              <option value="Sem preferência">Sem preferência</option>
+              <option value="Rafael">Rafael — degradê</option>
+              <option value="Lucas">Lucas — cortes clássicos</option>
+              <option value="André">André — barba e acabamento</option>
+            </select>
+          </div>
+
+          <div class="form__row">
+            <div class="field">
+              <label class="field__label" for="f-date">Data</label>
+              <input class="field__control" id="f-date" name="date" type="date" required>
+            </div>
+            <div class="field">
+              <label class="field__label" for="f-time">Horário</label>
+              <select class="field__control" id="f-time" name="time" required disabled>
+                <option value="">Escolha a data</option>
+              </select>
+            </div>
+          </div>
+
+          <button class="btn btn--primary btn--block" type="submit">Enviar pelo WhatsApp</button>
+          <p class="form__status" id="booking-status" role="status" aria-live="polite"></p>
+
+          <details class="preview">
+            <summary>Ver a mensagem que será enviada</summary>
+            <p class="preview__text" id="booking-preview"></p>
+          </details>
+        </form>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         LOCALIZAÇÃO E FUNCIONAMENTO
+         ===================================================== -->
+    <section class="section section--charcoal" id="localizacao" aria-labelledby="local-title">
+      <div class="container location">
+        <div class="location__info" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__n">05</span> Localização</p>
+          <h2 class="display" id="local-title">Venha <em>conhecer.</em></h2>
+
+          <address class="address">
+            Rua Exemplo, 000<br>
+            Bairro Demonstrativo — Cidade/UF<br>
+            <span class="address__flag">Endereço fictício</span>
+          </address>
+
+          <h3 class="sr-only">Horários de funcionamento</h3>
+          <dl class="hours">
+            <div><dt>Segunda a sexta</dt><dd>09h – 20h</dd></div>
+            <div><dt>Sábado</dt><dd>09h – 18h</dd></div>
+            <div><dt>Domingo</dt><dd>Fechado</dd></div>
+          </dl>
+          <p class="fineprint">Horários demonstrativos.</p>
+
+          <button class="btn btn--outline" type="button" id="route-btn" disabled>Abrir rota</button>
+          <p class="fineprint" id="route-note">Disponível quando um endereço real for configurado em <code>js/main.js</code>.</p>
+        </div>
+
+        <div class="location__visual" data-reveal>
+          <figure class="location__photo">
+            <img src="img/ambiente-espelhos-900.webp" srcset="img/ambiente-espelhos-900.webp 900w, img/ambiente-espelhos-1600.webp 1600w"
+                 sizes="(min-width: 1024px) 50vw, 100vw" width="900" height="617" loading="lazy" decoding="async"
+                 alt="Salão com espelhos, prateleiras de produtos e cadeiras de barbeiro em couro marrom">
+          </figure>
+          <div class="map-slot" role="img" aria-label="Espaço reservado para o mapa">
+            <svg class="map-slot__pin" width="28" height="36" viewBox="0 0 28 36" aria-hidden="true" focusable="false"><path d="M14 1C7 1 1.5 6.4 1.5 13.2 1.5 22 14 35 14 35s12.5-13 12.5-21.8C26.5 6.4 21 1 14 1Z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="14" cy="13" r="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+            <span>Espaço reservado para o mapa</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         AVALIAÇÕES (fictícias)
+         ===================================================== -->
+    <section class="section" id="avaliacoes" aria-labelledby="aval-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__n">06</span> Avaliações</p>
+          <h2 class="display" id="aval-title">O que <em>dizem.</em></h2>
+        </header>
+
+        <div class="quotes">
+          <figure class="quote" data-reveal>
+            <span class="quote__tag">Depoimento fictício</span>
+            <blockquote>“Saí com o corte exatamente como imaginei e com a barba alinhada ao meu rosto.”</blockquote>
+            <figcaption>Cliente demonstrativo 01</figcaption>
+          </figure>
+          <figure class="quote" data-reveal>
+            <span class="quote__tag">Depoimento fictício</span>
+            <blockquote>“Atendimento calmo, sem pressa. Dá para perceber o cuidado nos detalhes.”</blockquote>
+            <figcaption>Cliente demonstrativo 02</figcaption>
+          </figure>
+          <figure class="quote" data-reveal>
+            <span class="quote__tag">Depoimento fictício</span>
+            <blockquote>“Agendar foi simples e o resultado ficou impecável. Já marquei o retorno.”</blockquote>
+            <figcaption>Cliente demonstrativo 03</figcaption>
+          </figure>
+        </div>
+
+        <p class="fineprint">Conteúdo fictício, escrito para demonstração. Não são opiniões de clientes reais.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================
+       FOOTER
+       ===================================================== -->
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="logo" href="#inicio" aria-label="Ateliê Barber — voltar ao topo">
+          <span class="logo__main">ATELIÊ</span>
+          <span class="logo__sub">BARBER</span>
+        </a>
+        <p class="footer__tagline">Mais que um corte. <em>Uma assinatura.</em></p>
+      </div>
+
+      <nav class="footer__col" aria-label="Rodapé">
+        <h2 class="footer__title">Navegação</h2>
+        <ul>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#profissionais">Profissionais</a></li>
+          <li><a href="#agendamento">Agendamento</a></li>
+          <li><a href="#localizacao">Localização</a></li>
+          <li><a href="#avaliacoes">Avaliações</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__col">
+        <h2 class="footer__title">Contato (demonstrativo)</h2>
+        <ul>
+          <li>WhatsApp: <span data-whatsapp-display>(00) 00000-0000</span></li>
+          <li>contato@ateliebarber.example</li>
+          <li>Rua Exemplo, 000 — Cidade/UF</li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h2 class="footer__title">Redes (demonstrativo)</h2>
+        <ul>
+          <li>Instagram: @ateliebarber</li>
+          <li>TikTok: @ateliebarber</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__legal">
+      <p>Projeto conceitual desenvolvido pela <strong>Melo Visual</strong>. Barbearia, profissionais, preços, endereço, contatos e depoimentos são fictícios.</p>
+      <p>Fotografias: Unsplash. © 2026 Ateliê Barber (conceito).</p>
+    </div>
+  </footer>
+</body>
+</html>
